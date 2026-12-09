@@ -9,8 +9,6 @@ import mysql.connector
 from datetime import datetime
 
 
-import utils.transport
-import utils.session
 # ─────────────────────────────────────────────
 # CONNECTION
 # ─────────────────────────────────────────────
